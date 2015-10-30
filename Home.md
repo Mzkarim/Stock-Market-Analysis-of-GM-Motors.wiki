@@ -14,7 +14,8 @@ We performed exploratory data analysis with GM motors stock market data and repo
 
 ### Our Solution :
 
-****Company Profile : 
+### Company Profile : 
+
 General Motors Company
 300 Renaissance Center
 Detroit, MI 48265
@@ -31,7 +32,8 @@ With exploratory Data  analysis (EDA) a statistical method is applied to uncover
 
 In this work our job was to perform exploratory data analysis (EDA). we collect data from publicly available web site ( GM motors, NYSE). We did EDA to observe the data pattern, compare the distribution, find out any missing data or duplicate data and to check violations of statistical assumptions.  
 
-**Performing EDA we have the following finding :**
+### Performing EDA we have the following finding :
+
 1. **Dimensionality of datasets** : Measurements made on two variables ( Closing price and Volume), therefore 
                                     our data sets can be called Bi variate.
 
