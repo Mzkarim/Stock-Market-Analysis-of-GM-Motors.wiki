@@ -1,10 +1,11 @@
 # Stock-Market-Analysis-of-GM-Motors
 
 We performed exploratory data analysis with GM motors stock market data and report our findings.
-Problem statement :
 
-* Download GM motolrs stock market data which includes their daily closing price and volume for the last two    years.
-* Clean the data
+### Problem statement :
+
+* Download GM motors stock market data which includes their daily closing price and volume for the last two  years.
+* Clean the data and check data characterictics
 * Conduct exploratory data analysis and generate frequency distribution histogram
 * Conduct descriptive analysis
         * Measures of central tendency
@@ -33,9 +34,11 @@ In this work our job was to perform exploratory data analysis (EDA). we collect 
 **Performing EDA we have the following finding :**
 1. **Dimensionality of datasets** : Measurements made on two variables ( Closing price and Volume), therefore 
                                     our data sets can be called Bi variate.
+
 2. **Numerical summaries of data :** 
                  *  Central tendency measured
                  *  Variation or variability measured
+
 3.  **Graphical summaries of data :**
        It is said that " A picture is worth a 1,000 words". Based on our data observation we drew    
       frequency distribution histogram.
